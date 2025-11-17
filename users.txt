@@ -1,0 +1,8 @@
+admin
+tomcat
+manager
+root
+administrator
+role1
+both
+
